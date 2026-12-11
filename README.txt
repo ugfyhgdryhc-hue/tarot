@@ -1,18 +1,12 @@
-ARCANA — Tarot sitesi
-======================
-
+ARCANA — Güncellenmiş Tarot sitesi
+=================================
 Dosyalar:
-- index.html: Açılış / ana sayfa
-- choose.html: Kart seçme sayfası (önce üç kart seçilir, yorum gösterilmez)
-- reading.html: Seçilen kartların açılımı ve yorum
-- styles.css: Tasarım ve mobil uyum
-- app.js: Animasyon ve etkileşim
-- cards.js: 22 Büyük Arkana kartı ve yorumları
+- index.html: Ana sayfa ve açılış animasyonu
+- choose.html: 78 kapalı karttan üç kart seçme ekranı
+- reading.html: Seçilen kartların açılması ve yorumları
+- styles.css: Tasarım, kart arkası ve responsive düzen
+- app.js: Seçim, animasyon ve açılım mantığı
+- cards.js: 78 kartlık tarot destesi (22 Büyük Arkana + 56 Küçük Arkana)
 
-Çalıştırma:
-1. ZIP'i çıkarın.
-2. index.html dosyasını tarayıcıda açın.
-3. Yayına almak için tüm dosyaları aynı klasör yapısıyla hosting'e yükleyin.
-
-Not: Google Fonts kullanımı için internet bağlantısı gerekir; bağlantı yoksa klasik serif/yedek fontlar kullanılır.
-Kart yorumları sembolik/eğlence ve kişisel düşünme amaçlıdır.
+Kart seçme ekranında kart adları ve ön yüzleri gösterilmez. 78 kartın tamamı aynı arka yüzle görünür. Üç kart seçilip devam edilince ön yüz ve yorumlar açılır.
+Başlatmak için index.html dosyasını açın; yayınlamak için tüm dosyaları aynı klasör yapısıyla hosting'e yükleyin.
