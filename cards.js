@@ -1,0 +1,25 @@
+// Arcana'nın büyük arkana kartları — sembolik, düşünmeye davet eden yorumlar.
+const TAROT_CARDS = [
+ {id:0,name:"Deli",en:"THE FOOL",symbol:"✧",roman:"0",meaning:"Yeni bir sayfanın eşiğindesin. Bilmediğin bir yola adım atma isteği var; cesaretin kadar hazırlığını da yanına al.",keywords:"Başlangıç · Özgürlük · Cesaret"},
+ {id:1,name:"Büyücü",en:"THE MAGICIAN",symbol:"☿",roman:"I",meaning:"Elindeki imkânlar düşündüğünden fazla. Bir fikri gerçeğe dönüştürmek için doğru araçları bir araya getirme zamanı.",keywords:"Yaratıcılık · İrade · Beceri"},
+ {id:2,name:"Başrahibe",en:"THE HIGH PRIESTESS",symbol:"☾",roman:"II",meaning:"Her şeyin hemen açıklığa kavuşması gerekmiyor. Sessiz kaldığında fark ettiğin ayrıntılar sana yol gösterebilir.",keywords:"Sezgi · Gizem · İç ses"},
+ {id:3,name:"İmparatoriçe",en:"THE EMPRESS",symbol:"❀",roman:"III",meaning:"Büyümek için alan aç. Emek verdiğin bir şey ilgi, sabır ve şefkatle güçlenebilir.",keywords:"Bereket · Yaratım · Şefkat"},
+ {id:4,name:"İmparator",en:"THE EMPEROR",symbol:"♜",roman:"IV",meaning:"Dağınık duran konuları düzene sokma zamanı. Sınırlarını belirlemek ve sağlam bir plan kurmak seni rahatlatabilir.",keywords:"Düzen · Sorumluluk · Güven"},
+ {id:5,name:"Aziz",en:"THE HIEROPHANT",symbol:"✥",roman:"V",meaning:"Bir öğreti, gelenek veya güvendiğin birinin deneyimi önünü aydınlatabilir. Yine de kendi doğrunu kendin tart.",keywords:"Değerler · Öğrenme · Rehberlik"},
+ {id:6,name:"Âşıklar",en:"THE LOVERS",symbol:"♡",roman:"VI",meaning:"Bir seçim yalnızca iki seçenek arasında kalmak değildir; neye değer verdiğini anlamaktır. Kalbinle aklını aynı masaya oturt.",keywords:"Bağ · Uyum · Seçim"},
+ {id:7,name:"Savaş Arabası",en:"THE CHARIOT",symbol:"✦",roman:"VII",meaning:"İlerlemek istiyorsun. Dikkatini dağıtan sesleri azaltıp enerjini tek bir yöne verdiğinde yol açılabilir.",keywords:"Kararlılık · Hareket · Odak"},
+ {id:8,name:"Güç",en:"STRENGTH",symbol:"∞",roman:"VIII",meaning:"Gerçek güç her zaman sert olmak değildir. Sabırla ve kendine hâkim olarak yaklaşmak, zor bir anı yumuşatabilir.",keywords:"Sabır · Cesaret · Denge"},
+ {id:9,name:"Ermiş",en:"THE HERMIT",symbol:"☼",roman:"IX",meaning:"Biraz geri çekilip kendi sesini duymaya ihtiyacın olabilir. Yalnızlık bazen kaçış değil, düşünceleri toparlama alanıdır.",keywords:"İçe dönüş · Bilgelik · Sükûnet"},
+ {id:10,name:"Kader Çarkı",en:"WHEEL OF FORTUNE",symbol:"◉",roman:"X",meaning:"Koşullar değişiyor. Kontrol edemediğin şeylere tutunmak yerine, değişim karşısında nasıl duracağını seçebilirsin.",keywords:"Döngü · Değişim · Fırsat"},
+ {id:11,name:"Adalet",en:"JUSTICE",symbol:"⚖",roman:"XI",meaning:"Bir meseleye daha açık gözle bakma zamanı. Duygularını yok saymadan, gerçekleri ve sonuçları birlikte değerlendir.",keywords:"Dürüstlük · Denge · Karar"},
+ {id:12,name:"Asılan Adam",en:"THE HANGED MAN",symbol:"⟡",roman:"XII",meaning:"Şimdilik beklemek boşa zaman kaybı olmayabilir. Perspektifini değiştirmek, aynı duruma başka bir kapıdan bakmanı sağlar.",keywords:"Bekleyiş · Teslimiyet · Bakış açısı"},
+ {id:13,name:"Ölüm",en:"DEATH",symbol:"✺",roman:"XIII",meaning:"Bir dönemin kapanması, yeni bir şeyin yer açması demek olabilir. Değişim ürkütse de artık taşımak istemediğin yükleri fark et.",keywords:"Dönüşüm · Bitiş · Yenilenme"},
+ {id:14,name:"Denge",en:"TEMPERANCE",symbol:"⚗",roman:"XIV",meaning:"Acele kararlar yerine ölçülü adımlar. Zıt görünen iki ihtiyacı uzlaştırdığında daha sakin bir yol bulabilirsin.",keywords:"Uyum · Ölçü · İyileşme"},
+ {id:15,name:"Şeytan",en:"THE DEVIL",symbol:"♠",roman:"XV",meaning:"Seni kendine bağlayan alışkanlığı veya düşünceyi fark et. Bir şeyi istemekle ona mecbur hissetmek aynı şey değil.",keywords:"Bağlılık · Arzu · Farkındalık"},
+ {id:16,name:"Kule",en:"THE TOWER",symbol:"ϟ",roman:"XVI",meaning:"Sağlam sandığın bir düşünce sarsılabilir. Bu anı yalnızca kayıp olarak değil, gerçeği daha net görme fırsatı olarak da düşün.",keywords:"Sarsıntı · Uyanış · Yeniden kurma"},
+ {id:17,name:"Yıldız",en:"THE STAR",symbol:"✷",roman:"XVII",meaning:"Yorulduğun yerde umut yeniden filizlenebilir. Küçük ama içten bir adım, kendine güvenini tazelemene yardım eder.",keywords:"Umut · İlham · Ferahlık"},
+ {id:18,name:"Ay",en:"THE MOON",symbol:"☽",roman:"XVIII",meaning:"Belirsizlikler zihninde büyüyor olabilir. Varsayımlarla gerçekleri ayır; her his bir işaret olsa da her his kanıt değildir.",keywords:"Duygular · Belirsizlik · Rüya"},
+ {id:19,name:"Güneş",en:"THE SUN",symbol:"☼",roman:"XIX",meaning:"Açıklık, canlılık ve paylaşım öne çıkıyor. İyi giden şeyleri küçümseme; sevincine yer aç.",keywords:"Neşe · Açıklık · Canlılık"},
+ {id:20,name:"Mahkeme",en:"JUDGEMENT",symbol:"♢",roman:"XX",meaning:"Geçmişte bıraktığın bir konu yeniden düşünülmek isteyebilir. Kendini yargılamak yerine, öğrendiklerini yanında taşı.",keywords:"Uyanış · Hesaplaşma · Çağrı"},
+ {id:21,name:"Dünya",en:"THE WORLD",symbol:"◎",roman:"XXI",meaning:"Bir döngüyü tamamlama ve emeğinin sonucunu görme teması var. Başarıyı fark et, sonra yeni ufka bak.",keywords:"Tamamlanma · Bütünlük · Yolculuk"}
+];

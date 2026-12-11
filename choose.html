@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171313"><title>Kartlarını Seç — Arcana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">✳</span> ARCANA</a>
+    <span class="top-note">ÜÇ KARTLIK AÇILIM</span>
+    <a class="nav-link" href="index.html">← Ana sayfa</a>
+  </header>
+  <main class="selection-wrap">
+    <div class="section-heading">
+      <p class="eyebrow"><span class="eyebrow-line"></span> ADIM 01 / SEZGİLERİNE GÜVEN</p>
+      <h1>Üç kartını <em>seç.</em></h1>
+      <p class="intro">Aşağıdaki kartlardan üç tanesine dokun. Henüz yorum yok — önce seçimlerin tamamlanmasını bekliyoruz.</p>
+    </div>
+    <div class="selection-meta"><span id="selectionCount">0 / 3 SEÇİLDİ</span><span>İçinden geleni seç, fazla düşünme.</span></div>
+    <div class="card-grid" id="cardGrid" aria-label="Seçilebilir tarot kartları"></div>
+    <div class="selection-bottom">
+      <p id="selectionHint">Üç kart seçtiğinde açılımın hazır olacak.</p>
+      <button class="primary-button disabled" id="continueButton" disabled>Seçimlerimi tamamla <span>→</span></button>
+    </div>
+  </main>
+  <footer class="footer"><span>© ARCANA — KENDİNE DÖN</span><span>made by <b>realexantos - Uğur</b></span></footer>
+  <script src="cards.js"></script><script src="app.js"></script>
+</body></html>
